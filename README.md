@@ -29,7 +29,7 @@ I build reporting systems for fashion brands that sell on many marketplaces. Tha
 
 - ✅ **[Marketplace Order-Report Cleaner](https://github.com/ashishkumar-analytics/ecommerce-order-report-cleaner)**: turns raw Amazon and other marketplace order reports into one standard table (date, order ID, SKU, qty, amount, status), ready for pivots and dashboards *(Python, Pandas)*
 - ✅ **[Days-of-Supply & Production Planning](https://github.com/ashishkumar-analytics/days-of-supply-sql)**: SKU-wise sales velocity, days of supply, stock status and a ranked production plan that counts pieces already in production *(SQL: CTEs, window functions)*
-- 🔨 **Multi-Marketplace Sales Dashboard** (in progress): portal-wise sales, returns and target-vs-achievement dashboard *(Power BI)*
+- ✅ **[Multi-Marketplace Sales Dashboard](https://github.com/ashishkumar-analytics/marketplace-sales-dashboard)**: 5-page Power BI report for a fashion brand on Amazon, Flipkart, Myntra, Ajio and Blinkit: sales, targets, returns, a state map of India and SKU drill-through *(Power BI, DAX, Power Query)*
 
 > All projects use sample or anonymised data. No company data is shared.
 
